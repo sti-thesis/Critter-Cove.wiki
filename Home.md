@@ -4,3 +4,6 @@ Welcome to the critters wiki!
 - [Storyboard](https://docs.google.com/document/d/1shr1Tb33eMBDvPEf3eFIz6oNnoVfDtAW5HKT1BpyTUU/edit?usp=sharing)
 - [Animal Specifications](https://dasmarinassti-my.sharepoint.com/:w:/g/personal/espina_293904_dasmarinas_sti_edu_ph/EYJeUS28vGlDunieDsRWQ_8B7xZySS3TJ1mvJid_FtKnFg?e=0pcr1D)
 
+- [Chapter 1 Revisions](https://dasmarinassti-my.sharepoint.com/:w:/g/personal/lalu_217599_dasmarinas_sti_edu_ph/EfAmTQOE1pZJgFxnoA7zHDABwwAKZVIQSWa1IqKBAzuE6A?e=PSiCcR)
+- [Chapter 2](https://docs.google.com/document/d/1SK2kV3jElDEZLOzMtiZaOCenLB-z0SaYoonOyprqNYA/edit?usp=sharing)
+
